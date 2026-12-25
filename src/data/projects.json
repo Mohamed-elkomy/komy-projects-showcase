@@ -21,7 +21,7 @@
     "demoRepo": null,
     "demoUrl": "https://albaraqawy-erp.vercel.app",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:54:50Z",
+    "updatedAt": "2026-12-25T16:02:14Z",
     "hasDemoCredentials": true,
     "structure": [
       ".agents",
@@ -275,7 +275,7 @@
     "demoRepo": null,
     "demoUrl": "https://elmohandis-dashboard-v2-demo.vercel.app",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:03:38Z",
+    "updatedAt": "2026-12-25T15:16:17Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -366,7 +366,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T03:01:49Z",
+    "updatedAt": "2026-12-25T15:18:23Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -415,7 +415,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:47:53Z",
+    "updatedAt": "2026-12-25T16:08:06Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -507,7 +507,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T01:32:09Z",
+    "updatedAt": "2026-12-25T15:50:04Z",
     "hasDemoCredentials": false,
     "structure": [
       ".github",
@@ -636,7 +636,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:20:35Z",
+    "updatedAt": "2026-12-25T18:24:00Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -653,6 +653,7 @@
       "_cc.log"
     ],
     "screenshots": [
+      "./screenshots/khadamat-dashboard-demo/desktop-dashboard.jpg",
       "./screenshots/khadamat-dashboard-demo/desktop-home.jpg",
       "./screenshots/khadamat-dashboard-demo/mobile-home.jpg"
     ]
@@ -678,7 +679,7 @@
     "demoRepo": null,
     "demoUrl": "https://mashora-main-front-beryl.vercel.app",
     "htmlUrl": null,
-    "updatedAt": "2026-12-24T23:15:13Z",
+    "updatedAt": "2026-12-25T15:17:32Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -806,7 +807,7 @@
     "demoRepo": null,
     "demoUrl": "https://muslim-academy-demo.vercel.app",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:07:40Z",
+    "updatedAt": "2026-12-25T15:44:16Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -844,7 +845,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:44:57Z",
+    "updatedAt": "2026-12-25T15:17:17Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -885,7 +886,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:51:33Z",
+    "updatedAt": "2026-12-25T16:05:50Z",
     "hasDemoCredentials": true,
     "structure": [
       ".agents",
@@ -927,7 +928,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:35:32Z",
+    "updatedAt": "2026-12-25T15:52:24Z",
     "hasDemoCredentials": false,
     "structure": [
       ".github",
@@ -965,7 +966,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:42:01Z",
+    "updatedAt": "2026-12-25T15:19:14Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -1014,7 +1015,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T03:00:46Z",
+    "updatedAt": "2026-12-25T16:04:10Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -1058,7 +1059,7 @@
     "demoRepo": null,
     "demoUrl": "https://professional-lawyer-demo.vercel.app",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:15:59Z",
+    "updatedAt": "2026-12-25T15:16:40Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -1107,7 +1108,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:49:44Z",
+    "updatedAt": "2026-12-25T15:47:04Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -1145,7 +1146,7 @@
     "demoRepo": null,
     "demoUrl": "https://realstate-dashboard-demo.vercel.app",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:03:09Z",
+    "updatedAt": "2026-12-25T15:41:17Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -1224,7 +1225,7 @@
     "demoRepo": null,
     "demoUrl": "",
     "htmlUrl": null,
-    "updatedAt": "2026-12-25T02:45:26Z",
+    "updatedAt": "2026-12-25T15:18:53Z",
     "hasDemoCredentials": true,
     "structure": [
       ".github",
@@ -3557,6 +3558,7 @@
       "_cc.log"
     ],
     "screenshots": [
+      "./screenshots/khadamat-dashboard-demo/desktop-dashboard.jpg",
       "./screenshots/khadamat-dashboard-demo/desktop-home.jpg",
       "./screenshots/khadamat-dashboard-demo/mobile-home.jpg"
     ]
